@@ -1,5 +1,6 @@
 import asyncio
 import re
+import os
 import aiosqlite
 from datetime import datetime
 from aiogram import Bot, Dispatcher, types
@@ -10,8 +11,8 @@ from aiogram.filters import Command
 # 🔹 PUT YOUR DATA HERE
 # ===============================
 
-BOT_TOKEN = "8016940409:AAErxT4zXd008zAExAMlaUfrGQDVxpQjDDo"
-ADMIN_ID = 103852038  # PUT YOUR TELEGRAM ID HERE
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_ID = int(os.getenv("ADMIN_ID")) # PUT YOUR TELEGRAM ID HERE
 
 # ===============================
 
